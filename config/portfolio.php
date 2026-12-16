@@ -1,13 +1,13 @@
 <?php
 
 return [
-    'name'     => 'Raka Pratama',
-    'brand'    => 'RAKA.DEV',
-    'title'    => 'Software Developer',
-    'since'    => 2021,
-    'location' => 'Kuala Lumpur, Malaysia',
-    'email'    => env('PORTFOLIO_EMAIL', 'hello@raka.dev'),
-    'whatsapp' => ['url' => 'https://wa.me/60123456789', 'label' => '+60 12-345 6789'],
+    'name'     => 'Fikri Fadzil',
+    'brand'    => 'Fikri.Dev',
+    'title'    => 'Website Developer',
+    'since'    => 2026,
+    'location' => 'Selangor, Malaysia',
+    'email'    => env('PORTFOLIO_EMAIL', 'fikrifadzil28@gmail.com'),
+    'whatsapp' => ['url' => 'https://wa.me/60183675135', 'label' => '+60 18-367 5135'],
 
     'images' => [
         'hero'     => 'https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1900&q=80',
@@ -16,9 +16,9 @@ return [
     ],
 
     'hero_meta' => [
-        ['label' => 'Experience', 'value' => '4+ Years'],
-        ['label' => 'Projects',   'value' => '32+'],
-        ['label' => 'Location',   'value' => 'KL, Malaysia'],
+        ['label' => 'Experience', 'value' => '1+ Years'],
+        ['label' => 'Projects',   'value' => '10+'],
+        ['label' => 'Location',   'value' => 'Selangor, Malaysia'],
     ],
 
     'projects' => [
@@ -48,16 +48,15 @@ return [
     ],
 
     'stats' => [
-        ['count' => 32, 'suffix' => '+', 'label' => 'PROJECTS'],
-        ['count' => 12, 'suffix' => '+', 'label' => 'CLIENTS'],
-        ['count' => 8,  'suffix' => '+', 'label' => 'YEARS LEARNING'],
-        ['count' => 99, 'suffix' => '%', 'label' => 'TIME ON TASK'],
+        ['count' => 12, 'suffix' => '+', 'label' => 'PROJECTS'],
+        ['count' => 0, 'suffix' => '+', 'label' => 'CLIENTS'],
+        ['count' => 3,  'suffix' => '+', 'label' => 'YEARS LEARNING'],
+        ['count' => 90, 'suffix' => '%', 'label' => 'TIME ON TASK'],
     ],
 
     'socials' => [
-        ['label' => 'GitHub',   'text' => 'GH', 'url' => '#'],
-        ['label' => 'LinkedIn', 'text' => 'IN', 'url' => '#'],
-        ['label' => 'Dribbble', 'text' => 'DR', 'url' => '#'],
+        ['label' => 'GitHub',   'text' => 'GH', 'url' => 'https://github.com/FikriFadz'],
+        ['label' => 'LinkedIn', 'text' => 'IN', 'url' => 'https://www.linkedin.com/in/fikri-fadzil/'],
     ],
 
     'nav' => [
