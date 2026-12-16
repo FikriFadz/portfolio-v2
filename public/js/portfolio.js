@@ -57,6 +57,50 @@
       b.style.setProperty('--mx', (e.clientX - r.left) + 'px');
       b.style.setProperty('--my', (e.clientY - r.top) + 'px');
     });
+
+    /* ---- Copy email ---- */
+    var copyEmail = document.querySelector('.copy-email');
+    if (copyEmail) {
+      copyEmail.addEventListener('click', function () {
+        var email = copyEmail.dataset.email;
+        var label = copyEmail.querySelector('.copy-email-label');
+        var showCopied = function () {
+          label.textContent = 'Copied ✓';
+          setTimeout(function () { label.textContent = 'Copy email'; }, 2200);
+        };
+        var fallback = function () {
+          var input = document.createElement('textarea');
+          input.value = email;
+          input.setAttribute('readonly', '');
+          input.style.position = 'fixed';
+          input.style.opacity = '0';
+          document.body.appendChild(input);
+          input.select();
+          try {
+            document.execCommand('copy');
+            showCopied();
+          } finally {
+            document.body.removeChild(input);
+          }
+        };
+        if (navigator.clipboard && window.isSecureContext) {
+          navigator.clipboard.writeText(email).then(showCopied).catch(fallback);
+        } else {
+          fallback();
+        }
+      });
+    }
+
+    /* ---- Brief chips ---- */
+    document.querySelectorAll('.brief-chip').forEach(function (chip) {
+      chip.addEventListener('click', function () {
+        var message = document.querySelector('#ms');
+        if (!message) return;
+        message.value = chip.dataset.message + ' ';
+        document.getElementById('contact').scrollIntoView({ behavior: 'smooth', block: 'start' });
+        setTimeout(function () { message.focus(); message.setSelectionRange(message.value.length, message.value.length); }, 500);
+      });
+    });
   });
 
   /* ---- Contact form (posts to Laravel) ---- */

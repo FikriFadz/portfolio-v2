@@ -7,7 +7,9 @@
         @include('sections.library')
         @include('sections.skills')
         @include('sections.about')
+        @include('sections.faq')
         @include('sections.contact')
+        @include('sections.closing')
     </main>
     @include('sections.footer')
     @include('sections.bottomnav')

@@ -8,6 +8,12 @@ return [
     'location' => 'Selangor, Malaysia',
     'email'    => env('PORTFOLIO_EMAIL', 'fikrifadzil28@gmail.com'),
     'whatsapp' => ['url' => 'https://wa.me/60183675135', 'label' => '+60 18-367 5135'],
+    'experience_years' => 3,
+    'public_repos' => [
+        'count' => 21,
+        'suffix' => '+',
+        'snapshot_at' => '2026-12',
+    ],
 
     'images' => [
         'hero'     => 'https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1900&q=80',
@@ -42,10 +48,9 @@ return [
     ],
 
     'stats' => [
-        ['count' => 12, 'suffix' => '+', 'label' => 'PROJECTS'],
-        ['count' => 21, 'suffix' => '+', 'label' => 'PUBLIC REPOS'],
-        ['count' => 3,  'suffix' => '+', 'label' => 'YEARS LEARNING'],
-        ['count' => 90, 'suffix' => '%', 'label' => 'TIME ON TASK'],
+        ['id' => 'projects', 'count' => null, 'suffix' => '', 'label' => 'PROJECTS'],
+        ['id' => 'public-repos', 'count' => null, 'suffix' => '+', 'label' => 'PUBLIC REPOS · DEC 2026 SNAPSHOT'],
+        ['id' => 'experience', 'count' => null, 'suffix' => '+', 'label' => 'YEARS EXPERIENCE'],
     ],
 
     'socials' => [

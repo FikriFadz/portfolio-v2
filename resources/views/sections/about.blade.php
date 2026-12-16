@@ -12,8 +12,16 @@
       <p class="reveal d2">I speak <b>English and Malay</b>. I like clean code, fast pages, and solving small problems in a simple way.</p>
       <div class="stats">
         @foreach ($p['stats'] as $stat)
+          @php
+            $count = match ($stat['id']) {
+              'projects' => count($p['projects']),
+              'public-repos' => $p['public_repos']['count'],
+              'experience' => $p['experience_years'],
+              default => $stat['count'],
+            };
+          @endphp
           <div class="reveal {{ $loop->index ? 'd' . $loop->index : '' }}">
-            <b><span data-count="{{ $stat['count'] }}">0</span>{{ $stat['suffix'] }}</b>
+            <b><span data-count="{{ $count }}">0</span>{{ $stat['suffix'] }}</b>
             <span>{{ $stat['label'] }}</span>
           </div>
         @endforeach

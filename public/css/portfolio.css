@@ -207,6 +207,34 @@ form{display:grid;gap:18px}
 .form-fail{background:rgba(255,77,94,.1);border:1px solid rgba(255,77,94,.4);color:var(--red)}
 .form-ok.show,.form-fail.show{display:block}
 
+/* ================= FAQ / CLOSING CTA ================= */
+.faq-list{max-width:760px;margin:0 auto;border-top:1px solid var(--line)}
+.faq-list details{border-bottom:1px solid var(--line)}
+.faq-list summary{min-height:44px;padding:18px 40px 18px 0;cursor:pointer;font-family:'Space Grotesk';font-weight:600;
+  list-style:none;position:relative}
+.faq-list summary::-webkit-details-marker{display:none}
+.faq-list summary::after{content:'+';position:absolute;right:4px;top:50%;transform:translateY(-50%);
+  color:var(--blue);font-size:22px}
+.faq-list details[open] summary::after{content:'−'}
+.faq-list details p{color:var(--muted);max-width:65ch;padding:0 40px 18px 0}
+.closing-wrap{display:flex;align-items:center;justify-content:space-between;gap:32px;
+  padding:44px;border:1px solid var(--line);border-radius:var(--radius);background:var(--panel)}
+.closing h2{font-size:clamp(28px,4vw,46px);line-height:1.05}
+.closing p{color:var(--muted);margin-top:10px}
+.brief-options{display:flex;gap:10px;flex-wrap:wrap}
+.brief-chip{min-width:44px;min-height:44px;background:rgba(255,255,255,.04);color:var(--txt);cursor:pointer}
+.brief-chip:hover{border-color:var(--blue);color:var(--blue)}
+
+/* ================= GROUPED FOOTER ================= */
+.footer-grid{display:grid;grid-template-columns:1.4fr repeat(3,minmax(140px,.7fr));gap:36px}
+.footer-grid>div:first-child p{color:var(--muted);font-size:13px;margin-top:14px}
+.footer-grid .brand{width:max-content}
+.footer-group{display:grid;align-content:start;justify-items:start;gap:8px}
+.footer-group h3{font-size:12px;color:var(--muted);letter-spacing:.12em;text-transform:uppercase;margin-bottom:6px}
+.footer-group>a{min-width:44px;min-height:44px;display:inline-flex;align-items:center;font-size:14px}
+.footer-group>a:hover{color:var(--blue)}
+.footer-group .socials{margin-top:0}
+
 /* ================= FOOTER ================= */
 footer{border-top:1px solid var(--line);padding:44px 0 30px;position:relative;z-index:2}
 .foot{display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap;align-items:center}
@@ -229,12 +257,17 @@ footer{border-top:1px solid var(--line);padding:44px 0 30px;position:relative;z-
   .skills{grid-template-columns:repeat(2,1fr)}
   .lib-grid{grid-template-columns:1fr}
   .scroll-cue{display:none}
+  .closing-wrap{align-items:flex-start;flex-direction:column}
+  .footer-grid{grid-template-columns:1fr 1fr}
 }
 @media(max-width:560px){
   .skills,.stats{grid-template-columns:1fr}
   .topbar .online{display:none}
   .sec{padding:70px 0}
   .bottomnav a{font-size:9px}
+  .closing-wrap{padding:28px 20px}
+  .brief-options{width:100%;display:grid;grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr;gap:28px}
 }
 @media(prefers-reduced-motion:reduce){
   *{animation:none!important;transition:none!important}

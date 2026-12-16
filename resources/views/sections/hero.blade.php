@@ -13,11 +13,13 @@
       <div class="hero-cta">
         <a href="#library" class="btn btn-primary">View My Work <span class="play">▶</span></a>
         <a href="#about" class="btn">About Me</a>
+        <button type="button" class="btn copy-email" data-email="{{ $p['email'] }}" aria-live="polite">
+          <span class="copy-email-label">Copy email</span>
+        </button>
       </div>
       <div class="hero-meta">
-        @foreach (array_slice($p['stats'], 0, 2) as $stat)
-          <div><span>{{ $stat['label'] }}</span><b>{{ $stat['count'] }}{{ $stat['suffix'] }}</b></div>
-        @endforeach
+        <div><span>Experience</span><b>{{ $p['experience_years'] }}+ Years</b></div>
+        <div><span>Projects</span><b>{{ count($p['projects']) }}{{ $p['stats'][0]['suffix'] }}</b></div>
         <div><span>Location</span><b>{{ $p['location'] }}</b></div>
       </div>
     </div>
