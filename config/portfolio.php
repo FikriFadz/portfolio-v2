@@ -15,25 +15,19 @@ return [
         'about'    => 'https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?auto=format&fit=crop&w=900&q=80',
     ],
 
-    'hero_meta' => [
-        ['label' => 'Experience', 'value' => '1+ Years'],
-        ['label' => 'Projects',   'value' => '10+'],
-        ['label' => 'Location',   'value' => 'Selangor, Malaysia'],
-    ],
-
     'projects' => [
         ['title' => 'Admin Dashboard', 'text' => 'A dashboard for a small business to track sales and customers.',
          'image' => 'https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=1000&q=80',
-         'stack' => ['React', 'Node.js', 'MongoDB'], 'progress' => 88],
+         'stack' => ['React', 'Node.js', 'MongoDB'], 'progress' => 88, 'url' => null],
         ['title' => 'Shop Online', 'text' => 'An online shop with payment, cart, and order tracking.',
          'image' => 'https://images.unsplash.com/photo-1556742049-0cfed4f6a455?auto=format&fit=crop&w=1000&q=80',
-         'stack' => ['Next.js', 'Stripe', 'Tailwind'], 'progress' => 72],
+         'stack' => ['Next.js', 'Stripe', 'Tailwind'], 'progress' => 72, 'url' => null],
         ['title' => 'API & Automation', 'text' => 'An API that sends data automatically between two systems.',
          'image' => 'https://images.unsplash.com/photo-1555949963-aa79dcee981c?auto=format&fit=crop&w=1000&q=80',
-         'stack' => ['Python', 'FastAPI', 'Docker'], 'progress' => 95],
+         'stack' => ['Python', 'FastAPI', 'Docker'], 'progress' => 95, 'url' => null],
         ['title' => 'Mobile App', 'text' => 'A simple app for tracking daily tasks and goals.',
          'image' => 'https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?auto=format&fit=crop&w=1000&q=80',
-         'stack' => ['Flutter', 'Firebase'], 'progress' => 64],
+         'stack' => ['Flutter', 'Firebase'], 'progress' => 64, 'url' => null],
     ],
 
     'skills' => [
@@ -49,7 +43,7 @@ return [
 
     'stats' => [
         ['count' => 12, 'suffix' => '+', 'label' => 'PROJECTS'],
-        ['count' => 0, 'suffix' => '+', 'label' => 'CLIENTS'],
+        ['count' => 21, 'suffix' => '+', 'label' => 'PUBLIC REPOS'],
         ['count' => 3,  'suffix' => '+', 'label' => 'YEARS LEARNING'],
         ['count' => 90, 'suffix' => '%', 'label' => 'TIME ON TASK'],
     ],

@@ -1,6 +1,6 @@
 <section class="hero" id="home">
   <div class="hero-bg">
-    <img src="{{ $p['images']['hero'] }}" alt="Circuit board">
+    <img src="{{ $p['images']['hero'] }}" alt="Circuit board and electronic components" width="1900" height="1267" loading="eager" fetchpriority="high" decoding="async">
   </div>
   <div class="container hero-inner">
     <div>
@@ -15,14 +15,15 @@
         <a href="#about" class="btn">About Me</a>
       </div>
       <div class="hero-meta">
-        @foreach ($p['hero_meta'] as $m)
-          <div><span>{{ $m['label'] }}</span><b>{{ $m['value'] }}</b></div>
+        @foreach (array_slice($p['stats'], 0, 2) as $stat)
+          <div><span>{{ $stat['label'] }}</span><b>{{ $stat['count'] }}{{ $stat['suffix'] }}</b></div>
         @endforeach
+        <div><span>Location</span><b>{{ $p['location'] }}</b></div>
       </div>
     </div>
     <div class="hero-visual">
       <div class="profile reveal">
-        <img src="{{ $p['images']['portrait'] }}" alt="{{ $p['name'] }} portrait">
+        <img src="{{ $p['images']['portrait'] }}" alt="{{ $p['name'] }}, software developer in Malaysia" width="900" height="1125" loading="eager" fetchpriority="high" decoding="async">
         <div class="cap"><h3>{{ $p['name'] }}</h3><p>Full-stack developer · Malaysia</p></div>
       </div>
     </div>

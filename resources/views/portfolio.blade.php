@@ -2,11 +2,13 @@
 
 @section('content')
     @include('sections.topbar')
-    @include('sections.hero')
-    @include('sections.library')
-    @include('sections.skills')
-    @include('sections.about')
-    @include('sections.contact')
+    <main id="main-content">
+        @include('sections.hero')
+        @include('sections.library')
+        @include('sections.skills')
+        @include('sections.about')
+        @include('sections.contact')
+    </main>
     @include('sections.footer')
     @include('sections.bottomnav')
 @endsection

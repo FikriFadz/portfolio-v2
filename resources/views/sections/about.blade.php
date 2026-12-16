@@ -1,7 +1,7 @@
 <section class="sec" id="about">
   <div class="container about">
     <div class="profile reveal">
-      <img src="{{ $p['images']['about'] }}" alt="Developer at work" loading="lazy">
+      <img src="{{ $p['images']['about'] }}" alt="{{ $p['name'] }} working on a software project" width="900" height="1125" loading="lazy" decoding="async">
       <div class="cap"><h3>Since {{ $p['since'] }}</h3><p>Building software in Malaysia</p></div>
     </div>
     <div>

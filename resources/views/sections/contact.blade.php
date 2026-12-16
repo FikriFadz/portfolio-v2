@@ -16,21 +16,21 @@
         <div class="field">
           <label for="nm">Your Name</label>
           <input id="nm" name="name" type="text" placeholder="Name" value="{{ old('name') }}">
-          <div class="msg">Please write your name</div>
+          <div class="msg" aria-live="polite">Please write your name</div>
         </div>
         <div class="field">
           <label for="em">Email</label>
           <input id="em" name="email" type="email" placeholder="you@email.com" value="{{ old('email') }}">
-          <div class="msg">Please write a valid email</div>
+          <div class="msg" aria-live="polite">Please write a valid email</div>
         </div>
         <div class="field">
           <label for="ms">Project Message</label>
           <textarea id="ms" name="message" rows="4" placeholder="What do you need?">{{ old('message') }}</textarea>
-          <div class="msg">Please write a short message</div>
+          <div class="msg" aria-live="polite">Please write a short message</div>
         </div>
         <button class="btn btn-primary" type="submit" style="justify-self:start">Send Message <span class="play">▶</span></button>
-        <div class="form-ok" id="formOk"></div>
-        <div class="form-fail" id="formFail"></div>
+        <div class="form-ok" id="formOk" role="status" aria-live="polite"></div>
+        <div class="form-fail" id="formFail" role="alert" aria-live="assertive"></div>
       </form>
     </div>
   </div>
